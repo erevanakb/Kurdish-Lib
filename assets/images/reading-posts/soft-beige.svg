@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" xml:lang="ckb">
+  <title>پۆستێکی ئەدەبی بە ڕەنگی بێژی گەرم</title>
+  <desc>دیزاینێکی مینیمال و ڕووناک، بە کتێبی کراوە و بوتڵێکی بچووک لەسەر مێز.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f2e7d4"/><stop offset=".6" stop-color="#e9d8bd"/><stop offset="1" stop-color="#d7c09f"/></linearGradient>
+    <radialGradient id="sun"><stop stop-color="#fffdf5" stop-opacity=".82"/><stop offset="1" stop-color="#fffdf5" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bottle" x2="1" y2="1"><stop stop-color="#a9764e"/><stop offset="1" stop-color="#594235"/></linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#bg)"/>
+  <circle cx="820" cy="337" r="390" fill="url(#sun)"/>
+  <rect x="54" y="54" width="972" height="1242" rx="8" fill="none" stroke="#8c7155" stroke-opacity=".48"/>
+  <text x="932" y="116" text-anchor="end" fill="#6d5947" font-family="Vazirmatn, Noto Sans Arabic, sans-serif" font-size="22" letter-spacing="2">کۆمەڵەی خوێندنەوە</text>
+  <text x="148" y="116" fill="#6d5947" font-family="sans-serif" font-size="21" letter-spacing="3">04 / 04</text>
+  <path d="M148 153H932" stroke="#8c7155" stroke-opacity=".48"/>
+  <path d="M779 254h2v234h-2z" fill="#a28d6d"/>
+  <path d="M690 296q90-53 181-10v168q-91-42-181 8z" fill="#d5bd98" stroke="#9d8160" stroke-width="4"/>
+  <path d="M703 313q74-34 150-3v136q-76-27-150 8z" fill="#f4e9d5"/>
+  <path d="M735 337h89M735 360h89M735 383h89M735 406h89" stroke="#bca98c" stroke-width="3" opacity=".7"/>
+  <path d="M193 520h694" stroke="#9d8160" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M270 518l15-133 123 12-15 133z" fill="#b5825f"/><path d="m285 385 123 12-3 24-123-12z" fill="#deb896"/>
+  <path d="M406 526l14-177 129 10-14 177z" fill="#657064"/><path d="m420 349 129 10-2 26-129-10z" fill="#a9ab8e"/>
+  <path d="M551 530l13-146 117 10-13 146z" fill="#d0b889"/><path d="m564 384 117 10-2 23-117-10z" fill="#ead9b5"/>
+  <text x="540" y="695" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="#4c4034" font-family="Vazirmatn, Noto Sans Arabic, sans-serif" font-size="47" font-weight="500">
+    <tspan x="540" dy="0">لە نێوان هەر دێڕێکدا،</tspan>
+    <tspan x="540" dy="77">دەرفەتێک هەیە بۆ</tspan>
+    <tspan x="540" dy="77">تێگەیشتنێکی نوێتر</tspan>
+    <tspan x="540" dy="77">لە خۆت.</tspan>
+  </text>
+  <path d="M290 1006h500" stroke="#9d8160" stroke-opacity=".5"/>
+  <path d="M266 1121q128-97 274 0v92q-137-75-239-5z" fill="#f8efdf" stroke="#9e876a" stroke-width="3"/>
+  <path d="M814 1121q-128-97-274 0v92q137-75 239-5z" fill="#f3e5ce" stroke="#9e876a" stroke-width="3"/>
+  <path d="M540 1119v93" stroke="#b59a78" stroke-width="3"/>
+  <g transform="translate(810 956)">
+    <path d="M20 27h70v37l24 32v136q0 26-25 26H21q-25 0-25-26V96l24-32z" fill="url(#bottle)" stroke="#775a41" stroke-opacity=".7" stroke-width="3"/>
+    <path d="M30 7h50v26H30z" fill="#554237"/><path d="M28 115h54v67H28z" fill="#e4d3b6" opacity=".94"/>
+    <path d="M11 92h15v132H11z" fill="#fff0d8" opacity=".25"/><path d="M40 139h29" stroke="#79513c" stroke-width="3"/>
+  </g>
+  <text x="540" y="1261" text-anchor="middle" fill="#6d5947" font-family="Vazirmatn, Noto Sans Arabic, sans-serif" font-size="18" letter-spacing="2">هەر دێڕێک، دەرگایەکە</text>
+</svg>

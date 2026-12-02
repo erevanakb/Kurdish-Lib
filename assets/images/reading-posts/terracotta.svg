@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" xml:lang="ckb">
+  <title>خوێندنەوەیەک بە ڕەنگی تراکۆتا</title>
+  <desc>پۆستێکی ئەدەبی لە گۆشەیەکی گەرم، بە کتێب، چرای خوێندن و بوتڵێکی بچووک.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0.9" y2="1"><stop stop-color="#6b382d"/><stop offset=".58" stop-color="#a9553c"/><stop offset="1" stop-color="#d28b62"/></linearGradient>
+    <radialGradient id="lamp"><stop stop-color="#ffd99b" stop-opacity=".36"/><stop offset="1" stop-color="#ffd99b" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bottle" x2="1" y2="1"><stop stop-color="#b7794d"/><stop offset="1" stop-color="#593528"/></linearGradient>
+    <pattern id="grain" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M0 71.5H72" stroke="#f4d7b4" stroke-opacity=".035"/></pattern>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#bg)"/>
+  <rect width="1080" height="1350" fill="url(#grain)"/>
+  <circle cx="765" cy="374" r="385" fill="url(#lamp)"/>
+  <rect x="54" y="54" width="972" height="1242" rx="8" fill="none" stroke="#f1c99c" stroke-opacity=".52"/>
+  <text x="932" y="116" text-anchor="end" fill="#f3d9b8" font-family="Vazirmatn, Noto Sans Arabic, sans-serif" font-size="22" letter-spacing="2">کۆمەڵەی خوێندنەوە</text>
+  <text x="148" y="116" fill="#f3d9b8" font-family="sans-serif" font-size="21" letter-spacing="3">01 / 04</text>
+  <path d="M148 153H932" stroke="#f3d9b8" stroke-opacity=".48"/>
+  <path d="M190 508H890" stroke="#542f29" stroke-width="26" stroke-linecap="round"/>
+  <path d="M244 503V243h180v260M450 503V210h172v293M650 503V260h170v243" fill="#703d32" stroke="#d89c70" stroke-opacity=".55" stroke-width="5"/>
+  <path d="M262 290h145v184H262zM468 259h135v215H468zM668 309h134v165H668z" fill="#94533e"/>
+  <path d="M279 305v155m18-155v155m18-155v155m18-155v155m18-155v155m18-155v155m18-155v155M485 275v183m21-183v183m21-183v183m21-183v183m21-183v183M685 324v137m20-137v137m20-137v137m20-137v137m20-137v137" stroke="#e9b27f" stroke-opacity=".67" stroke-width="7"/>
+  <path d="M182 558h716" stroke="#f2bc86" stroke-opacity=".5" stroke-width="3"/>
+  <path d="M275 541h526l-40 71H315z" fill="#422e2a" opacity=".72"/>
+  <path d="M337 533l28-140 126 26-28 139z" fill="#e1b06d"/><path d="M365 393l126 26-6 28-126-26z" fill="#f2d29a"/>
+  <path d="M493 540l23-174 131 18-22 174z" fill="#34433c"/><path d="M516 366l131 18-4 30-131-18z" fill="#77866a"/>
+  <path d="M639 540l22-123 123 20-20 123z" fill="#a9a078"/><path d="M661 417l123 20-5 25-122-20z" fill="#d2c49b"/>
+  <path d="M210 964c0-230 148-365 330-365s330 135 330 365v208H210z" fill="#472e2c" opacity=".28"/>
+  <text x="540" y="713" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="#fff0d6" font-family="Vazirmatn, Noto Sans Arabic, sans-serif" font-size="53" font-weight="600">
+    <tspan x="540" dy="0">خوێندنەوە کات ناکوژێت،</tspan>
+    <tspan x="540" dy="82">بەڵکو کات پڕ دەکات</tspan>
+    <tspan x="540" dy="82">لە مانا.</tspan>
+  </text>
+  <path d="M305 935q235-53 470 0" fill="none" stroke="#f2c08e" stroke-opacity=".5" stroke-width="2"/>
+  <path d="M302 1114h478l-45 92H347z" fill="#e3c18f"/><path d="M540 1117v88" stroke="#ad7958" stroke-width="3"/>
+  <path d="M314 1115q110-76 226 0v86q-113-65-193-3z" fill="#f4dfbb"/><path d="M766 1115q-110-76-226 0v86q113-65 193-3z" fill="#ecd1a6"/>
+  <g transform="translate(816 944)">
+    <path d="M20 27h70v37l24 32v136q0 26-25 26H21q-25 0-25-26V96l24-32z" fill="url(#bottle)" stroke="#efc49a" stroke-opacity=".65" stroke-width="3"/>
+    <path d="M30 7h50v26H30z" fill="#55362d"/><path d="M28 115h54v67H28z" rx="4" fill="#e5c394" opacity=".91"/>
+    <path d="M11 92h15v132H11z" fill="#f4d2a3" opacity=".2"/><path d="M40 139h29" stroke="#79513c" stroke-width="3"/>
+  </g>
+  <text x="540" y="1261" text-anchor="middle" fill="#f3d9b8" font-family="Vazirmatn, Noto Sans Arabic, sans-serif" font-size="18" letter-spacing="2">کتێب · ئارامی · بیرکردنەوە</text>
+</svg>

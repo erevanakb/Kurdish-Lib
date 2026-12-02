@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" xml:lang="ckb">
+  <title>بیرکردنەوە لە مێزێکی سەوزی زەیتوونی</title>
+  <desc>پۆستێکی ئەدەبی لە مێزێکی ئارام، بە کتێب، ڕووەک و بوتڵێکی بچووک.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#39483b"/><stop offset=".57" stop-color="#71806a"/><stop offset="1" stop-color="#a6a483"/></linearGradient>
+    <radialGradient id="sun"><stop stop-color="#e9dfb9" stop-opacity=".37"/><stop offset="1" stop-color="#e9dfb9" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bottle" x2="1" y2="1"><stop stop-color="#9f7148"/><stop offset="1" stop-color="#4a4231"/></linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#bg)"/>
+  <circle cx="280" cy="330" r="390" fill="url(#sun)"/>
+  <rect x="54" y="54" width="972" height="1242" rx="8" fill="none" stroke="#e1dfc3" stroke-opacity=".62"/>
+  <text x="932" y="116" text-anchor="end" fill="#e8e5cf" font-family="Vazirmatn, Noto Sans Arabic, sans-serif" font-size="22" letter-spacing="2">کۆمەڵەی خوێندنەوە</text>
+  <text x="148" y="116" fill="#e8e5cf" font-family="sans-serif" font-size="21" letter-spacing="3">03 / 04</text>
+  <path d="M148 153H932" stroke="#e1dfc3" stroke-opacity=".48"/>
+  <path d="M842 210c-120 50-170 145-174 250 83-15 162-102 174-250z" fill="#3d5a48" stroke="#c9d2a7" stroke-opacity=".55" stroke-width="3"/>
+  <path d="M668 461q91-133 169-245" fill="none" stroke="#c9d2a7" stroke-width="4"/>
+  <path d="M227 523h626" stroke="#3d5141" stroke-width="16" stroke-linecap="round"/>
+  <path d="M320 506l19-161 133 14-19 161z" fill="#d1c59c"/><path d="m339 345 133 14-4 27-132-14z" fill="#ede1ba"/>
+  <path d="M451 509l22-204 136 15-22 204z" fill="#465f4e"/><path d="m473 305 136 15-3 28-136-15z" fill="#839274"/>
+  <path d="M592 511l16-154 117 13-16 154z" fill="#927a5c"/><path d="m608 357 117 13-3 25-117-13z" fill="#c1aa82"/>
+  <path d="M169 579h742v6H169z" fill="#e1d5ac" opacity=".46"/>
+  <text x="540" y="739" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="#f3f0dc" font-family="Vazirmatn, Noto Sans Arabic, sans-serif" font-size="50" font-weight="500">
+    <tspan x="540" dy="0">بیرکردنەوەی قووڵ</tspan>
+    <tspan x="540" dy="80">لەوێوە دەست پێدەکات</tspan>
+    <tspan x="540" dy="80">کە پەلەکردن دەوەستێت.</tspan>
+  </text>
+  <path d="M254 1001q286-34 572 0" fill="none" stroke="#d1d1ac" stroke-opacity=".56" stroke-width="2"/>
+  <path d="M324 1113h432l-37 92H361z" fill="#d5c9a2"/><path d="M540 1116v87" stroke="#9e9877" stroke-width="3"/>
+  <path d="M338 1114q95-70 202 0v86q-98-60-174-3z" fill="#f0e5c5"/><path d="M742 1114q-95-70-202 0v86q98-60 174-3z" fill="#e6dcb9"/>
+  <g transform="translate(810 956)">
+    <path d="M20 27h70v37l24 32v136q0 26-25 26H21q-25 0-25-26V96l24-32z" fill="url(#bottle)" stroke="#e1d9b8" stroke-opacity=".72" stroke-width="3"/>
+    <path d="M30 7h50v26H30z" fill="#423c31"/><path d="M28 115h54v67H28z" fill="#e0d4ad" opacity=".93"/>
+    <path d="M11 92h15v132H11z" fill="#f4e8bf" opacity=".22"/><path d="M40 139h29" stroke="#786347" stroke-width="3"/>
+  </g>
+  <text x="540" y="1261" text-anchor="middle" fill="#e8e5cf" font-family="Vazirmatn, Noto Sans Arabic, sans-serif" font-size="18" letter-spacing="2">هێواشی · تێڕامان · سروشت</text>
+</svg>
